@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Infinity 中文组表速查",
+  "description": "在组表时速查中英文名称、武器射程、黑客程序及技能效果。",
+  "version": "0.3.5",
+  "minimum_chrome_version": "116",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://infinityuniverse.com/army/*",
+        "https://army.infinitythegame.com/*"
+      ],
+      "js": [
+        "data.js",
+        "details.js",
+        "army.js"
+      ],
+      "css": [
+        "army.css"
+      ]
+    }
+  ]
+}
